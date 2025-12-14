@@ -1,0 +1,9 @@
+@import url("variables.css"); 
+@import url("base.css"); 
+@import url("/componentes/botones.css"); 
+@import url("/componentes/cartas.css"); 
+@import url('/componentes/formulario.css'); 
+@import url('/componentes/modal.css'); 
+@import url('/componentes/navbar.css'); 
+@import url('/componentes/items.css'); 
+@import url('/componentes/tabs.css');

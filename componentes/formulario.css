@@ -1,0 +1,79 @@
+.forma { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+} 
+
+.input, .select { 
+    width: 100%; 
+    padding: 10px; 
+    background: #1b1b1b; 
+    border: 1px solid var(--color-border); 
+    color: white; 
+    border-radius: var(--radius);
+} 
+
+.input:focus, 
+.select:focus { 
+    border-color: var(--color-primary);
+} 
+
+.checkbox { 
+    accent-color: var(--color-primary);
+} 
+
+.form_error { 
+    color: #ff4d4d; 
+    font-size: 0.9rem; 
+    display: none;
+} 
+
+.form_input.error { 
+    border: 2px solid #ff3333;
+} 
+
+#modalform { 
+    position: fixed; 
+    inset: 0; 
+    background: rgba(0, 0, 0, 0.8); 
+    display: none; 
+    justify-content: center; 
+    align-items: center;
+} 
+
+#modalform .modal_contenido { 
+    background: #111; 
+    padding: 25px; 
+    border-radius: 10px; 
+    border: 1px solid red; 
+    width: 300px; 
+    text-align: center;
+} 
+
+#modalform h3 { 
+    margin: 0; 
+    color: red;
+} 
+
+#modalform p { 
+    color: white; 
+    opacity: 0.9;
+} 
+
+.btneviar { 
+    width: fit-content; 
+    padding: 8px 16px; 
+    background: var(--color-primary); 
+    color: white; 
+    border-radius: var(--radius); 
+    border: none; 
+    cursor: pointer;  
+} 
+
+.btneviar:hover { 
+    background: #ff0000;
+} 
+
+.form_input.error { 
+    border: 2px solid #ff3333;
+}

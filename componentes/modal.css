@@ -1,0 +1,55 @@
+.modal { 
+    position: fixed; 
+    inset: 0; 
+    background: rgba(20, 20, 20, 0.95); 
+    display: none; 
+    opacity: 0;  
+    transition: opacity 0.2s ease; 
+
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}  
+
+.modal_content { 
+    background: #1a1a1a; 
+    padding: 25px; 
+    border-radius: 10px; 
+    width: 300px; 
+
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    text-align: center; 
+    position: relative;
+}
+
+
+.modal--active { 
+    opacity: 1;
+}
+
+.modal h3 { 
+    margin-top: 0; 
+    font-size: 1.4rem;
+    color: white; 
+} 
+
+.modal p { 
+    margin: 0; 
+    color: white; 
+    opacity: 0.8; 
+} 
+
+.modal_cerrar { 
+    position: absolute; 
+    top: 10px; 
+    right: 15px; 
+    font-size: 30px; 
+    cursor: pointer; 
+    color: var(--color-primary);
+} 
+
+.modal_cerrar:hover { 
+    color: white;
+}

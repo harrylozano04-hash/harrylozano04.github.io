@@ -1,0 +1,55 @@
+.carta { 
+    background: var(--color-bg-light);
+    padding: var(--spacing);
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    width: 320px;
+    margin: 20px auto; 
+    overflow: hidden; 
+    transition: border 0.4s ease;
+} 
+
+.carta:hover { 
+    border: 2px solid var(--color-primary);
+}
+
+.carta_img { 
+    width: 100%;
+    height: 150px;           
+    object-fit: cover;       
+    object-position: center;
+    border-radius: var(--radius);
+    display: block;
+} 
+
+.carta_titulo { 
+    margin-top: 10px; 
+    color: var(--color-primary);
+}  
+
+.carta_info { 
+    display: none;
+    margin-top: 10px; 
+    color: white;
+}
+
+.carta_text { 
+    margin-bottom: 10px; 
+    opacity: 0.8;
+} 
+
+.carta_info--visible { 
+    display: block; 
+    animation: fadeIn 0.3s ease;
+}  
+
+.carta_toggle { 
+    display: block; 
+    margin: 10px auto 0 auto; 
+    width: fit-content;
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(-5px); } 
+    to { opacity: 1; transform:  translateY(0); }
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema UI</title> 
+
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body> 
+
+    <header> 
+        <h1>Sistema UI - DEMO</h1> 
+        <p>Componentes UI desarrollados en HTML + CSS</p>
+    </header>
+    <nav class="navbar"> 
+        <div class="navbar_logo">Componentes UI</div> 
+        <ul class="navbar_menu"> 
+            <li><a href="#botones">Botones</a></li> 
+            <li><a href="#cartas">Tarjetas</a></li> 
+            <li><a href="#formulario">Formularios</a></li> 
+            <li><a href="#modal">Modal</a></li> 
+            <li><a href="#items">Items</a></li> 
+            <li><a href="#tabs">Tabs</a></li>
+        </ul>
+    </nav>  
+    <!--botones-->
+
+    <section id="buttons" class="section"> 
+        <h2>Botones</h2>  
+        <button class="btn btn--primary">Primario</button>
+        <button class="btn btn--secondary">Secundario</button> 
+        <button class="btn btn--disable" disabled>Deshabilitado</button>
+    </section>  
+    <!--cartas-->
+
+    <section id="carta" class="section"> 
+        <h2>Trajetas</h2> 
+        <div class="carta">  
+            <img class="carta_img" src="imagenes/imagen1.jpg" alt="Imagen de ejemplo"> 
+
+            <dir class="carta_info"> 
+                <h3 class="carta_titulo">Tarjeta UI</h3> 
+                <p class="carta_text">Es un componente reutilizable</p>
+            </dir> 
+
+            <button class="btn btn--primary carta_toggle" >Leer más</button>
+        </div>
+    </section> 
+
+    <!--formulario-->
+    <section id="formas" class="section"> 
+        <h2>Formularios</h2> 
+        <form id="form-contacto" class="forma"> 
+
+            <label>Nombre 
+                <input type="text" id="camponombre" class="input form_input"> 
+            </label>  
+
+            <label>Ciudad 
+                <select id="campociudad" class="select form_input"> 
+                    <option value="">--Seleccione---</option>
+                    <option>Esmeraldas</option> 
+                    <option>Quito</option> 
+                    <option>Guayaquil</option>
+                </select>
+            </label>  
+
+            <label> 
+                <input type="checkbox" id="campoterminos" class="checkbox" /> Acepto términos
+            </label> 
+
+            <button type="button" id="btnenviar" class="btnenviar">Enviar</button> 
+
+            <p id="form-error" class="form_error">* Llene todos los campos</p>
+        </form>
+    </section>   
+
+    <div id="modalform"> 
+        <div class="modal_contenido"> 
+            <h3>Mensaje Enviado</h3> 
+            <p>Muchas Gracias</p>
+        </div>
+    </div>
+    <!--Modal-->
+
+    <section id="modal" class="section"> 
+        <h2>Modal</h2> 
+        <button class="btn btn--primary" onclick="openModal()">Abrir Modal</button> 
+        <div id="modalWindow" class="modal"> 
+            <div class="modal_content"> 
+
+                <span class="modal_cerrar" onclick="closeModal()">&times;</span> 
+            
+                <h3>Ventana Modal</h3> 
+                <p> Este es un modal reutilizable</p>
+            </div>
+        </div>
+    </section> 
+
+    <section id="accordi" class="section"> 
+        <h2>Items</h2> 
+        <div class="accordi"> 
+            <div class="accordi_item"> 
+                <button class="accordi_header">Item 1</button> 
+                <div class="accordi_contenido">Informe del item 1</div>
+            </div> 
+            <div class="accordi_item"> 
+                <button class="accordi_header">Item 2</button> 
+                <div class="accordi_contenido">Informe del item 2</div>
+            </div>
+        </div>
+    </section> 
+
+    <section id="tabs" class="section">
+        <h2>Tabs</h2> 
+
+        <div class="tabs"> 
+            <div class="tabs_header"> 
+                <button class="tab_btn active" data-tab="tab1">Tab 1</button> 
+                <button class="tab_btn" data-tab="tab2">Tab 2</button> 
+                <button class="tab_btn" data-tab="tab3">Tab 3</button>
+            </div> 
+
+            <div class="tabs_content"> 
+                <div id="tab1" class="tab_content active"> 
+                    Informe de la primera Ventana. 
+                </div> 
+                <div id="tab2" class="tab_content"> 
+                    Informe de la segunda Ventana. 
+                </div> 
+                <div id="tab3" class="tab_content"> 
+                    Informe de la tercera ventana.
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

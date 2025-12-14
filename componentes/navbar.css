@@ -1,0 +1,29 @@
+.navbar { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background: var(--color-bg-light); 
+    padding: var(--spacing); 
+    border-bottom: 1px solid var(--color-border);
+} 
+
+.navbar_logo { 
+    color: var(--color-primary); 
+    font-size: 20px; 
+    font-weight: bold;
+} 
+
+.navbar_menu { 
+    display: flex; 
+    list-style: none; 
+    gap: 20px;
+} 
+
+.navbar_menu a { 
+    color: var(--color-text); 
+    text-decoration: none;
+} 
+
+.navbar_menu a:hover { 
+    color: var(--color-primary);
+}

@@ -1,0 +1,16 @@
+:root { 
+    --color-bg: #121212; 
+    --color-bg-light: #1e1e1e; 
+    --color-text: #f2f2f2;  
+
+    --color-primary: #c92e2a;  
+    --color-primary-dark: #7f1d1d; 
+
+    --color-border: #2a2a2a; 
+
+    --radius: 8px;  
+    --spacing: 16px; 
+
+    --font-main: 'Segoe UI', sans-serif; 
+
+}
